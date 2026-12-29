@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36977423/README.md)
 <p align="center">
   <img src="title.svg" alt="Hi! Welcome! My name is Luan Diego. I'm a Full-Stack Web Developer" width="800" />
 </p>
