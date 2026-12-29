@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="setup.webp" alt="Developer at his desk" width="700" />
+  <img src="final.webp" alt="Developer at his desk" width="700" />
 </p>
 
 ### About me
