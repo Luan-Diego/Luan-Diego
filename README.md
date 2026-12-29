@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="setup.gif" alt="Developer at his desk" width="700" />
+  <img src="setup.webp" alt="Developer at his desk" width="700" />
 </p>
 
 ### About me
@@ -70,13 +70,10 @@ I'm a web developer and operating systems enthusiast, especially of the many Lin
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 
-### Contribution snake
+### Contribution Pac-Man
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Luan-Diego/Luan-Diego/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Luan-Diego/Luan-Diego/output/snake.svg" alt="Snake eating my contribution graph" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/Luan-Diego/Luan-Diego/output/pacman.svg" alt="Pac-Man eating my contributions" width="100%" />
 </p>
 
 ### Contact
