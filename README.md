@@ -11,8 +11,14 @@
 I'm a web developer and operating systems enthusiast, especially of the many Linux distributions (I use Kali Linux as my secondary system). I started with HTML, CSS and JavaScript on the front end, and today I also build with React, TypeScript, Vue, Node.js and MongoDB. I keep studying new frameworks and technologies to grow as a full-stack developer.
 
 <p align="center">
-  <img height="180" src="https://raw.githubusercontent.com/Luan-Diego/Luan-Diego/output/stats.svg" alt="GitHub stats" />
-  <img height="180" src="https://raw.githubusercontent.com/Luan-Diego/Luan-Diego/output/top-langs.svg" alt="Most used languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Luan-Diego/Luan-Diego/output/stats-dark.svg" />
+    <img height="180" src="https://raw.githubusercontent.com/Luan-Diego/Luan-Diego/output/stats-light.svg" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Luan-Diego/Luan-Diego/output/top-langs-dark.svg" />
+    <img height="180" src="https://raw.githubusercontent.com/Luan-Diego/Luan-Diego/output/top-langs-light.svg" alt="Most used languages" />
+  </picture>
 </p>
 
 ### Featured projects
