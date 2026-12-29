@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/36977423/README.md)
 <p align="center">
   <img src="title.svg" alt="Hi! Welcome! My name is Luan Diego. I'm a Full-Stack Web Developer" width="800" />
 </p>
@@ -66,10 +67,13 @@ I'm a web developer and operating systems enthusiast, especially of the many Lin
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 
-### Contribution Pac-Man
+### Contribution
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Luan-Diego/Luan-Diego/output/pacman.svg" alt="Pac-Man eating my contributions" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Luan-Diego/Luan-Diego/output/pacman-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Luan-Diego/Luan-Diego/output/pacman-light.svg" alt="Pac-Man eating my contributions" width="100%" />
+  </picture>
 </p>
 
 ### Contact
