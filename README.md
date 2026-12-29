@@ -1,9 +1,5 @@
-<h3 align="center">Hi! Welcome! My name is Luan Diego 👋</h3>
-
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=UnifrakturMaguntia&size=34&color=E50914&pause=1000&center=true&vCenter=true&width=600&height=60&lines=I'm+a+Full-Stack+Web+Developer;React+%2B+TypeScript+%2B+Node.js;Always+learning+something+new" alt="I'm a Full-Stack Web Developer" />
-  </a>
+  <img src="title.svg" alt="Hi! Welcome! My name is Luan Diego. I'm a Full-Stack Web Developer" width="800" />
 </p>
 
 <p align="center">
