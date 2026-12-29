@@ -2,7 +2,7 @@ name: Profile cards
 
 on:
   schedule:
-    - cron: "17 3 * * *" # once a day
+    - cron: "17 */6 * * *" # every 6 hours
   workflow_dispatch:
   push:
     branches: [main]
@@ -16,13 +16,17 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Generate snake
-        uses: Platane/snk/svg-only@v3
+      - uses: actions/setup-node@v6
         with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake.svg
-            dist/snake-dark.svg?palette=github-dark
+          node-version: 24
+
+      - name: Generate Pac-Man
+        run: |
+          npm install --no-save --no-package-lock pacman-contribution-graph@5.5.2
+          node .github/scripts/pacman.mjs
+        env:
+          USERNAME_GH: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate stats card
         uses: stats-organization/github-readme-stats-action@v2
